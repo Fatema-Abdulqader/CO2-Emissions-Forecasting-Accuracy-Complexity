@@ -1,14 +1,13 @@
 # CO2 emissions forecasting: accuracy-complexity trade-offs
 
-**Status: PREPUBLICATION AUDIT SNAPSHOT. Not yet validated as a fully reproducible release.**
+ 
 
 Research implementation associated with *The Price of Simplicity: Quantifying Accuracy-Complexity Trade-Offs in Explainable CO2 Emissions Forecasting*.
 
 ## Contents
 - `code/run_experiment.py`: experimental driver.
 - `code/co2ml/`: dataset handling, feature construction, feature selection, model registry, evaluation, explainability, and table/figure generation.
-- `code/make_paper.py`, `code/check_paper.py`, lint utilities: manuscript artifact tooling; require additional manuscript files and result artifacts not provided in this package.
-
+- `code/make_paper.py`, `code/check_paper.py`, 
 ## Dataset inputs (not redistributed)
 The code expects public source files at these paths relative to the repository root:
 - `data/raw/ccpp/CCPP/Folds5x2_pp.xlsx`
