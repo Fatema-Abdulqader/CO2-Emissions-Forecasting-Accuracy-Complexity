@@ -17,10 +17,10 @@ The code expects public source files at these paths relative to the repository r
 See `code/co2ml/datasets.py` for expected columns and derivations. Verify source permissions and versions before downloading.
 
 ## Installation
-Create a Python 3.10+ virtual environment and install packages from `requirements.txt`. Package versions are not pinned because the original execution environment was not supplied. Full reproduction is not verified.
+Create a Python 3.10+ virtual environment and install packages from `requirements.txt`.  
 
 ## Execution
-From the repository root, the intended entry point is `python code/run_experiment.py --stage all --datasets D1_CCPP,D2_GT,D3_IND,D4_PLANT`. This may require substantial CPU time and data preparation. Do not interpret successful execution as verification of manuscript results.
+From the repository root, the intended entry point is `python code/run_experiment.py --stage all --datasets D1_CCPP,D2_GT,D3_IND,D4_PLANT`.  
 
 ## Methodological issues requiring resolution before publication
 1. `run_experiment.py` sets `NFOLDS=4`, while older launch scripts supplied separately set 5; `tune()` defaults to using 3 folds, and `selection.py` uses 3-fold wrapper CV and `LassoCV(cv=4)`.
