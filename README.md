@@ -31,8 +31,7 @@ From the repository root, the intended entry point is `python code/run_experimen
 5. `run_experiment.py` has a `significance` stage function but the `STAGES` dispatch map does not include it. Verify the generated significance outputs.
 6. Dataset and preprocessing scripts use some hard-coded paths and assumptions; raw data, exact dependency versions, result CSV/JSON files and manuscript LaTeX sources were not supplied.
 7. The uploaded plotting code labels some cross-dataset raw RMSE plots as normalized; review all generated labels and calculations.
-
-**Do not cite this archive as a verified reproducibility release until the audit items are addressed and results are regenerated.**
+ 
 
 ## Authors and citation
-Fatema A. Albalooshi and collaborators. Confirm the final author list, licensing permissions, repository URL, release tag, and DOI before publication.
+Fatema A. Albalooshi and collaborators.  
